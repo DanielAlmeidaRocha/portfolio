@@ -1,4 +1,4 @@
-# portfolio
+
 Portfólio profissional – Estágio e Júnior
 # Portfólio Profissional – Daniel Rocha
 
@@ -60,15 +60,58 @@ Principais responsabilidades:
 
 ---
 
-## Projetos Práticos
+🔹 Automação Web com Python – Simulação de Ações Humanas
 
-**Automação Web com Python – Simulação de Ações Humanas**
+Desenvolvimento de um script em Python utilizando a biblioteca PyAutoGUI
 
-* Desenvolvimento de um script em Python utilizando a biblioteca **PyAutoGUI**
-* Automação de ações de mouse e teclado no navegador
-* Captura da posição atual do cursor do mouse na tela
-* Execução de scroll automático para cima, simulando comportamento humano
-* Projeto focado em automação, lógica e interação com o sistema operacional
+Automação de ações de mouse e teclado no navegador
+
+Captura da posição atual do cursor do mouse na tela
+
+Execução de scroll automático para cima, simulando comportamento humano
+
+Projeto focado em automação, lógica e interação com o sistema operacional
+
+🔹 AdShield Scan – Analisador de Criativos para Google Ads e Meta Ads
+🔗 Acesse o projeto: https://ad-shield-scan.base44.app/
+
+Aplicação web desenvolvida para analisar imagens de criativos publicitários e identificar o risco de bloqueio com base nas políticas do Google Ads e Meta Ads.
+
+Principais funcionalidades:
+
+Upload de imagens (JPG, PNG e WEBP)
+
+Validação de tamanho e formato de arquivo
+
+Extração de texto da imagem (OCR)
+
+Análise automatizada com classificação de risco:
+
+Baixo risco
+
+Médio risco
+
+Alto risco
+
+Identificação de possíveis violações de políticas
+
+Exibição de resultado separado para Google Ads e Meta Ads
+
+Interface moderna com foco em usabilidade (desenvolvido em Base44)
+
+Tecnologias e conceitos aplicados:
+
+Estruturação de lógica de negócio
+
+Integração com API de análise de imagem / OCR
+
+Classificação baseada em regras e critérios de políticas de anúncios
+
+Validação de dados
+
+Estrutura de aplicação SaaS
+
+Design de interface e experiência do usuário
 
 ---
 
